@@ -12,3 +12,7 @@
 The comparison covers these specific results. It is not a claim of exhaustive priority.
 
 [Scientific guide](../science/README.md) · [Educational source](../learning/README.md)
+
+## Quantum return after plane disclosure
+
+[Delayed Subspace Readout, support averaging](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/6f62f8400ee8d6d9537335bf201859254823a07a/science/model.md) gives the invariant-instrument step. [Benoît Collins, Product of random projections](https://arxiv.org/abs/math/0406560) supplies the finite Jacobi law. The [return calculation](../science/arbitrary-planes.md) uses these tools with the two branch scores above. The asymptotic subspace criterion of Hayden and Penington does not specify these two finite memory optima.

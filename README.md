@@ -15,6 +15,12 @@ The first design optimizes exact heralded recovery. The second optimizes determi
 
 Run `python3 verification/check.py` at the repository root. See the [finite checks](verification/README.md) for requirements and expected output.
 
+## A qubit in any two-plane
+
+With [Delayed Subspace Readout](https://github.com/GoGoKo699/Delayed-Subspace-Readout), replace the coordinate pair by any complex two-plane disclosed after storage. Its averaging argument makes one encoder optimal for both promises, using different decoders. In four dimensions with two memory levels the worst-plane optima are **2/5** for exact return and **303/350** for Bell fidelity. Neither optimum is attained with a countable record.
+
+[Joint calculation](science/arbitrary-planes.md) · [Finite test](verification/check_planes.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
