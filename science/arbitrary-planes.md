@@ -14,7 +14,7 @@ Refine the classical record to single Kraus operators A as in the [pair calculat
 
 ```math
 p(G)=\lambda_{\min}(G),\qquad
-F(G)=\frac{\operatorname{tr}G+2\sqrt{\det G}}{4}.
+F(G)=\frac{\mathrm{tr}\,G+2\sqrt{\det G}}{4}.
 ```
 
 The heralded decoder inverts AV at the amplitude of its smaller singular value, rejecting a singular branch. The deterministic decoder undoes its polar isometry on the range. Both formulas apply because replacing two columns by AV leaves that argument unchanged.
@@ -24,8 +24,8 @@ Each score is homogeneous and concave on positive semidefinite matrices. The lea
 Apply the [support averaging argument](https://github.com/GoGoKo699/Delayed-Subspace-Readout/blob/6f62f8400ee8d6d9537335bf201859254823a07a/science/model.md) to either score s. Haar averaging over V makes the branch value f(B) invariant under unitary conjugation. Inside any m-plane Q containing the support of B, average the rotations of B. Writing Q also for its projector, concavity gives
 
 ```math
-f(B)\leq f\left(\frac{\operatorname{tr} B}{m}Q\right)
-=\frac{\operatorname{tr} B}{m}f(Q).
+f(B)\leq f\left(\frac{\mathrm{tr}\, B}{m}Q\right)
+=\frac{\mathrm{tr}\, B}{m}f(Q).
 ```
 
 Summing uses total trace d, also for continuous records by refining the instrument's Choi density relative to its trace measure. A worst-plane guarantee cannot exceed the resulting average bound.
