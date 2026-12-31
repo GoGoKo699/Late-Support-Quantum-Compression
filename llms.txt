@@ -1,0 +1,13 @@
+# Storing a qubit before its two modes are named
+
+A single excitation encodes an arbitrary qubit across two of n possible modes. The receiver must compress the state before learning which pair. With D quantum levels and free classical records, what is the best recovery?
+
+For a qubit on two later-disclosed modes, exact heralded recovery favors repeated orthogonal directions while deterministic Bell fidelity favors equiangular tight frames, with incompatible optima already for four modes and one memory qubit.
+
+Scope. One arbitrary input state on a coordinate pair, free classical flag and D quantum levels. Exact probability sharp when D divides n. Bell bound sharp for a complex equiangular tight frame. No universal existence claim.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [One encoder faces many possible pairs](science/model.md) for conventions and the first reduction.
+- Use [Two different extremal geometries](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
