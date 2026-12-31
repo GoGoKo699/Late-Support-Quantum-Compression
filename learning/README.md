@@ -11,6 +11,8 @@ Use [John Watrous, The Theory of Quantum Information, 2018 pre-publication editi
 
 An input on two named modes is a qubit. Before the names arrive, however, the encoder acts on all n possible basis vectors. Its columns must work in every pair. For each pair the smaller singular value controls exact reversal, while a Bell test sees the sum of both singular values. The new optimization concerns how to choose a common collection of columns for these two different tasks.
 
+For the separate arbitrary-plane problem, use Watrous §2.2.2 to replace a pair of columns by the restriction of a Kraus operator to an isometric copy of the qubit. Section 3.2.1 explains why a pure Bell target leads to an overlap. Average the unnormalized scores before taking the worst case.
+
 ## Background and preliminaries
 
 The first 10 milestones build the language of the experiment. The remaining 20 follow its argument through the operational conclusion. Each step builds on the preceding one unless earlier steps are listed separately.
@@ -196,3 +198,5 @@ Builds on M14, M24, M28 · [Two different extremal geometries](../science/proof.
 In intermediate dimensions the two equality conditions conflict. Four modes supply both witnesses, while other frame existence questions remain separate.
 
 Builds on M18, M24, M28, M29 · [Two different extremal geometries](../science/proof.md)
+
+Apply M30 again after allowing every two-plane. Check the two concavity statements and integrate the lesser eigenvalue in the [four-dimensional example](../science/arbitrary-planes.md). Explain why the coordinate equality conditions no longer decide compatibility.

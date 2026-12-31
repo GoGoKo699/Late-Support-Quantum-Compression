@@ -11,3 +11,5 @@ Scope. One arbitrary input state on a coordinate pair, free classical flag and D
 - Use [Two different extremal geometries](science/proof.md) for the rest of the derivation.
 - Follow [the study path](learning/README.md) for the educational source and milestones.
 - Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
+
+- Read [A qubit in any two-plane](science/arbitrary-planes.md) for the separate qubit problem on arbitrary planes. With arbitrary support, the least eigenvalue and the square root of the determinant are both concave. Averaging each effect over its support gives one encoder for both scores.
